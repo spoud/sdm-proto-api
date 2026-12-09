@@ -22,13 +22,13 @@
     "@connectrpc/connect": "^2.3.0"
   },
   "devDependencies": {
-    "@bufbuild/buf": "^1.75.0",
+    "@bufbuild/buf": "^1.76.0",
     "@bufbuild/protobuf": "^2.17.0",
     "@bufbuild/protoc-gen-es": "^2.17.0",
     "@connectrpc/connect": "^2.3.0",
     "@grpc/grpc-js": "^1.14.7",
-    "@types/node": "^26.6.6",
-    "ts-proto": "^2.22.0",
+    "@types/node": "^26.6.11",
+    "ts-proto": "^2.23.13",
     "typescript": "^7.0.2"
   },
   "publishConfig": {
