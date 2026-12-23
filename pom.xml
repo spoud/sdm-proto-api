@@ -24,7 +24,7 @@
 
     <!-- The generated stubs require a protobuf-java runtime >= this version. Consumers get it by
          importing sdm-proto-api-bom, so they never have to track it themselves. -->
-    <protobuf.version>4.37.0</protobuf.version>
+    <protobuf.version>4.37.1</protobuf.version>
     <grpc.version>1.82.0</grpc.version>
     <quarkus.version>3.35.2</quarkus.version>
   </properties>
